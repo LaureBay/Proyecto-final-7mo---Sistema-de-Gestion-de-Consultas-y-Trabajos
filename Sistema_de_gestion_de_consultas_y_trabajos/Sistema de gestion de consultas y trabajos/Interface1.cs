@@ -1,0 +1,11 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+namespace Sistema_de_gestion_de_consultas_y_trabajos
+{
+    public interface Interface1
+    {
+    }
+}

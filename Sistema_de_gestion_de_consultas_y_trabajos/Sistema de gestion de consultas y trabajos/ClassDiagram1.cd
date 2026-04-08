@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Sistema_de_gestion_de_consultas_y_trabajos.usuario">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAIAAAACAAAAAAAAAAAAAIAAAACAAAA=</HashCode>
+      <FileName>modelos\usuario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Sistema_de_gestion_de_consultas_y_trabajos.modelos.trabajo">
+    <Position X="3.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEACCAjAAAAIAAAEAAGDCAABAwAAAAAAACAAAEAgAgg=</HashCode>
+      <FileName>modelos\trabajo.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="IDCONSULTA" />
+      <Field Name="RESPONSABLES" />
+      <Field Name="IDSISTEMA" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Sistema_de_gestion_de_consultas_y_trabajos.modelos.sistema">
+    <Position X="6.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAABAAAAAAgAEAAIABAAAAAAAgABAAMAAQAhA=</HashCode>
+      <FileName>modelos\sistema.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Sistema_de_gestion_de_consultas_y_trabajos.modelos.puesto">
+    <Position X="8.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAhA=</HashCode>
+      <FileName>modelos\puesto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Sistema_de_gestion_de_consultas_y_trabajos.modelos.persona">
+    <Position X="8.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAECAAABAAQAAACEEAAAhBBAAAAAAAAAAAAAAwAAAgM=</HashCode>
+      <FileName>modelos\persona.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="PUESTO" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Sistema_de_gestion_de_consultas_y_trabajos.modelos.equipo">
+    <Position X="6.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAAAAAEAAAAAAAQAAAAAAAgAAAAIAAAAAA=</HashCode>
+      <FileName>modelos\equipo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Sistema_de_gestion_de_consultas_y_trabajos.modelos.contacto">
+    <Position X="10.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAAAAAEAAAAAAAQAAAAAAAgAAAAIAAAAAA=</HashCode>
+      <FileName>modelos\contacto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Sistema_de_gestion_de_consultas_y_trabajos.modelos.consulta">
+    <Position X="0.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgACAAAAAAAAgAAEAoVAIABBQCAAQAAAgAAAAgAAAgI=</HashCode>
+      <FileName>modelos\consulta.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
